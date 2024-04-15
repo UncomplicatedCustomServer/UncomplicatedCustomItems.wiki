@@ -2,7 +2,7 @@ Custom item example:
 
 `0:
      Name
-      name: 'Note'
+      name: Note
       
       description: 'Just contains text from admin or other clown'
       
