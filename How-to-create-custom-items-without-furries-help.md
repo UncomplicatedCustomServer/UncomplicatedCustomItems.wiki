@@ -15,5 +15,3 @@ Example of item you can see in config.
 * Command - Custom item command
 
 * Response - Custom item use response
-
-![Asd](https://ibb.co/pfrCvy4)
