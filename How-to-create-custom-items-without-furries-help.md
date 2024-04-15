@@ -16,4 +16,4 @@ Example of item you can see in config or on the picture.
 
 * Response - Custom item use response
 
-![](https://ibb.co/pfrCvy4)
+![Asd](https://ibb.co/pfrCvy4)
