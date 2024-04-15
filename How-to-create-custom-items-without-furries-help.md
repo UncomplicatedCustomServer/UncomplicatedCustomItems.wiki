@@ -1,6 +1,6 @@
 Custom item example:
 
-0:
+`0:
     # Name
       name: 'Note'
       # Description
@@ -18,3 +18,4 @@ Custom item example:
       command: ''
       # Use response
       response: 'Hello, welcome to UncomplicatedCustomItems by SpGerg!'
+`
