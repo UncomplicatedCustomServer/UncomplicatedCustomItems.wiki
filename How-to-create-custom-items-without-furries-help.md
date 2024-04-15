@@ -15,3 +15,5 @@ Example of item you can see in config or on the picture.
 * Command - Custom item command
 
 * Response - Custom item use response
+
+![](https://ibb.co/pfrCvy4)
