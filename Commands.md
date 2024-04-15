@@ -1,5 +1,3 @@
-# Commands 
-
 * .uci read - Shows custom item description
 
 * .uci use - Use custom item
