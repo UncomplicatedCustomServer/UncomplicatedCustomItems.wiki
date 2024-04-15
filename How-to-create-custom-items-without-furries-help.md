@@ -1,4 +1,4 @@
-Example of item you can see in config or on the picture. 
+Example of item you can see in config. 
 
 ## Paramaters
 
