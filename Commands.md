@@ -2,4 +2,4 @@
 
 * .uci use - Use custom item
 
-* .uci create <id> - Create custom item by id
+* .uci create <id> <type> - Create custom item by id. Types: Item, Armor, Weapon (CustomItems, CustomArmors, CustomWeapons).
