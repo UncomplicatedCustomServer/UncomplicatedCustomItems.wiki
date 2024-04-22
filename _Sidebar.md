@@ -1,7 +1,20 @@
-# How to create custom item?
+# UCI Wiki
 
-[How to create custom item](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/How-to-create-custom-items-without-furries-help)
-
-[How to create custom weapon](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/How-to-create-custom-weapon)
-
-[How to create custom armor](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/How-to-create-custom-armor)
+- [Home](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki)
+  * [How to install UCI](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki#how-to-install-uci)
+  * [Custom Item](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki#custom-item)
+- [Commands](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands)
+  * [Admin commands](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#admin-commands)
+    - [Summon](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#summon)
+    - [List](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#list)
+    - [Summoned](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#summoned)
+  * [User commands](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#user-commands)
+    - [Read](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#read)
+    - [Use](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#use)
+- [Specifics](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics)
+  * [Custom Item types](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#custom-item-types)
+    - [Item](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#item)
+    - [Weapon](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#weapon)
+    - [Armor](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#armor)
+    - [Keycard](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#keycard)
+  * [Enums](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#enums)
