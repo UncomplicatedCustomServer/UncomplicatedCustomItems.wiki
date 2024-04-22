@@ -60,7 +60,7 @@ The Id (`unsigned int`) identify a uniqe custom item.
 The name of the custom item.
 
 ### `string description`
-The description. Can be read with [`.uci read`](placeholder).
+The description. Can be read with [`.uci read`](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Commands#read).
 
 ### `float weight`
 The weight of the custom item as pickup.
@@ -73,8 +73,8 @@ The item scale as pickup.
 
 ### `[enum]CustomItemType custom_item_type`
 The type of the custom item.\
-Please see [the reference](placeholder).
+Please see [the reference](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#custom-item-types).
 
 ### `IData custom_data`
 A data object that contains specific item informations based on the `custom_item_type`.\
-Please see [the reference](placeholder).
+Please see [the reference](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#custom-item-types).
