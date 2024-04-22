@@ -3,10 +3,11 @@ This page contains every specifications that is needed to be able to use the plu
 # Custom Item types
 Our plugin handle different items in different ways.\
 At the moment the only available types are the following:
-- [Item](placeholder)
-- [Weapon](placeholder)
-- [Armor](placeholder)
-- [Keycard](placeholder)
+- [Item](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#item)
+- [Weapon](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#weapon)
+- [Armor](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#armor)
+- [Keycard](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#keycard)
+
 Every type has a different [`custom_data`](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki#idata-custom_data)
 
 ---
