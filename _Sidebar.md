@@ -18,3 +18,6 @@
     - [Armor](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#armor)
     - [Keycard](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#keycard)
   * [Enums](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomItems/wiki/Specifics#enums)
+
+## Needs more support?
+Join our [Official Discord server](https://discord.gg/5StRGu8EJV)!
