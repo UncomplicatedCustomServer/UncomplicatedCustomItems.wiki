@@ -140,3 +140,14 @@ This is the `custom_data` of a `Keycard` (first `C#` and then `YAML`):
 
 ### `[enum]KeycardPermissions permissions`
 The permissions of the keycard.
+
+---
+
+# Enums
+Many enums are not defined by us but by EXILED, so please take a look at these:
+- [ZoneType](https://discord.com/channels/656673194693885975/1081925485518409738)
+- [RoomType](https://discord.com/channels/656673194693885975/1081925714569338941)
+- [ItemType](https://discord.com/channels/656673194693885975/1146583792652398685/1146583792652398685)
+- [AmmoType](https://discord.com/channels/656673194693885975/1146583792652398685/1146585039027581041)
+- [EffectType](https://discord.com/channels/656673194693885975/1172647045237067788)
+- [RoleType](https://discord.com/channels/656673194693885975/1168331896187519086/1168331896187519086)
