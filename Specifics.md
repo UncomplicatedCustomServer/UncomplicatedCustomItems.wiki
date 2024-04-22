@@ -151,3 +151,4 @@ Many enums are not defined by us but by EXILED, so please take a look at these:
 - [AmmoType](https://discord.com/channels/656673194693885975/1146583792652398685/1146585039027581041)
 - [EffectType](https://discord.com/channels/656673194693885975/1172647045237067788)
 - [RoleType](https://discord.com/channels/656673194693885975/1168331896187519086/1168331896187519086)
+- [KeycardPermissions](https://discord.com/channels/656673194693885975/1082599226401370122)
